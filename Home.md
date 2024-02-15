@@ -25,6 +25,7 @@ Our project is CMS (Content management system) based, meaning the system provide
 
 ### Database Scheme 
 The design describes we have 3 separate tables each containing details on an individual entity of the database. Post table has total of 8 attributes, User table has 7 and Categories table has 4. Each attributes on different tables play vital role to fetch the posts using query in SQL. Attributes of Users table alone is mostly required for login and authorization purpose. For example user with role set as “normal” do not have access to manipulate categories table.
+
 ![Database Design](https://github.com/ChhiringLama/bca-4th-sems-project/blob/main/project-wiki/databaseschema.drawio.png)
 
 
@@ -35,4 +36,5 @@ The Level 1 Data Flow Diagram below shows the flow of data from one entity to an
 
 ### Use Case Diagram
 The below use case diagram explores the 3 Actors with total of 7 Use cases that represents the specific functionality of our System. Each actor has its own use case and some use case overlaps with other actors as well. Viewers of the system has total of 3 use cases; they can search, browse news category and view an article. System Users are the Users who can only update the news and do nothing more. They take the combined responsibility with the main admin of updating news articles in the system. This means adding, deleting and editing an article. 
+
 ![Use Case Diagram](https://github.com/ChhiringLama/bca-4th-sems-project/blob/main/project-wiki/use%20case.drawio%20(1).png)
